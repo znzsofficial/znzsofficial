@@ -1,11 +1,10 @@
 # NekoLaska
 
-I build Android apps with **Kotlin** and **Compose Multiplatform**, design virtual stages for the browser, and make MaiBot plugins at **[RoselindLabs](https://github.com/RoselindLabs)**.
+I build Android apps with **Kotlin** and **Compose Multiplatform**, make native MMD stages for Meta Quest, and build MaiBot plugins at **[RoselindLabs](https://github.com/RoselindLabs)**.
 
-[![MMD XR Stage — a ringed planet above the compass deck at Opal flight ports. Open the stage.](./assets/opal-stage.webp)](https://mmd-xr-stage.pages.dev/?set=glassPlanet&view=screen)
-<!-- Cover adapted from the project's own screenshot: https://github.com/znzsofficial/mmd-xr-stage/blob/b799eda3b2879a639dfc7ff89ae671ea570358d2/docs/screenshots/opal-compass.webp -->
+[![Starveil MMD — the red-roofed Hillside Cottage above a lamp-lit terrace and a winding tree. Open the project.](./assets/starveil-mmd.webp)](https://github.com/znzsofficial/starveil-mmd)
 
-Bring a character and a motion file to **[MMD XR Stage](https://github.com/znzsofficial/mmd-xr-stage)**. Watch the performance in a browser, or step onto the same set in VR with a Meta Quest. [Visit Opal flight ports →](https://mmd-xr-stage.pages.dev/?set=glassPlanet&view=screen)
+**[Starveil MMD](https://github.com/znzsofficial/starveil-mmd)** is a native MikuMikuDance stage for Meta Quest. Bring up to three PMX characters on stage with their VMD motions, and walk around the performance in VR. Rust, OpenXR and Vulkan; [build the preview APK from source](https://github.com/znzsofficial/starveil-mmd#build-and-install).
 
 ## Android & multiplatform
 
