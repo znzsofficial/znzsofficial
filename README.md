@@ -11,8 +11,8 @@ I build Android apps with **Kotlin** and **Compose Multiplatform**, make native 
 **[NeLuaJ+](https://github.com/znzsofficial/NeLuaJ)** · Android IDE  
 Write Lua on your phone and build it into an Android app without switching to a desktop.
 
-**[CalabiYauVoice](https://github.com/znzsofficial/CalabiYauVoice_GUI)** · Compose Multiplatform  
-Browse the Strinova Wiki’s character voices and download clips on Android or Windows.
+**[CalabiYauVoice](https://github.com/znzsofficial/CalabiYauVoice_GUI)** · Strinova Wiki client  
+Browse characters, weapons, guides and artwork on Android and Windows, built with Compose Multiplatform.
 
 ## [RoselindLabs](https://github.com/RoselindLabs)
 
